@@ -121,9 +121,20 @@ processing during normal flight and large-scale missions.
 - Improved runtime resource cleanup.
 - Reduced temporary memory allocations.
 
-## Screenshots
 
-Screenshots and gameplay demonstrations will be added here.
+## Emergency Fleet Showcase
+
+### Search and Rescue — SAR-01
+![SAR Helicopter](Updated%20SAR%20Livery.png)
+
+### Aircraft Rescue and Firefighting — ARFF-01
+![Fire and Rescue](Updated%20Fire%20Rescue%20Livery.png)
+
+### Emergency Medical Services — EMS-02
+![Medical Response](Updated%20EMS%20Livery.png)
+
+### Engineering Services — ENG-03
+![Engineering Services](Updated%20Engineering%20Livery.png)
 
 ## Compatibility
 
